@@ -5,7 +5,7 @@
 -- View 1: Hourly Fraud & Flagged Trend
 CREATE OR REPLACE VIEW vw_hourly_fraud_trend AS
 SELECT
-    trans_hour,
+    trans_hour,  
     COUNT(*) AS total_transactions,
     SUM(is_fraud) AS actual_frauds,
     SUM(final_flagged) AS flagged_transactions,
