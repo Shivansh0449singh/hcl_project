@@ -46,4 +46,4 @@ CREATE TABLE fact_transactions (
 
 -- Performance Indexes for Velocity & Time-Based Queries
 CREATE INDEX idx_fact_cc_time ON fact_transactions(cc_num, trans_date_trans_time);
-CREATE INDEX idx_fact_fraud   ON fact_transactions(is_fraud, final_flagged);
+CREATE INDEX idx_fact_fraud   ON fact_transactions(is_fraud, final_flagged);  
