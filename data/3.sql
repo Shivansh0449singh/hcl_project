@@ -1,6 +1,6 @@
 -- ==========================================================
 -- 03_analytics_queries.sql : Fraud Velocity & KPI Queries
--- ==========================================================
+-- ==========================================================   
 
 -- 1. SQL Window Function (LAG): Same Card par consecutive swipes ke beech time gap (minutes)
 SELECT
