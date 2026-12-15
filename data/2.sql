@@ -1,6 +1,6 @@
 -- ==========================================================
 -- 02_load.sql : Load Cleaned CSV into Star Schema Tables
--- ==========================================================
+-- ==========================================================  
 
 -- Staging table matching data/cleaned_transactions.csv
 CREATE TABLE stg_transactions (
